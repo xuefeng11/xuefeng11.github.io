@@ -54,8 +54,8 @@ In parallel, I develop novel generative AI models as core components of these sy
 
 - **Generative AI and World Models**
 
-  - Pretraining scientific foundation models 
   - Building world models for prediction, simulation, and planning
+  - Pretraining scientific foundation models 
 
 - **Human-AI-Robot Collaboration**
 
