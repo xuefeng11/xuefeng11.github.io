@@ -56,13 +56,13 @@ In parallel, I develop novel generative AI models as core components of these sy
 
   - Pretraining scientific foundation models and learning world models for prediction and planning
 
-- **Human-AI co-scientist**
+- **Human-AI-Robot co-scientist**
 
   - Human–AI collaboration for scientific reasoning, hypothesis refinement, and discovery
 
 - **AI for Biomedicine**
   - Biomolecular design and therapeutic discovery
-  - Target discovery, drug design, and lead optimization
+  - Virtual screening, target discovery, drug design, and lead optimization
 
 <!-- - **Multimodal Machine Learning**
   - Multimodal representation learning for biological systems   -->
@@ -100,7 +100,7 @@ I am fortunate to work with the following talented and motivated students and re
 - **Postdoctoral Researchers:**
 
   - Yisel Martinez Noa, Ph.D., University of Florida
-  - Xiao Luo, Ph.D., University of Chicago \*
+  - Xiao Luo, Ph.D., University of Chicago 
   - Xiaotian Duan, Ph.D., Argonne National Laboratory \*
   - Preethi Krishanan, Mayo Clinic \*
 
@@ -112,6 +112,7 @@ I am fortunate to work with the following talented and motivated students and re
   - Luna Lyu, Stanford University \*
   - Mingxuan Cao, University of Chicago \*
   - Zhenya Liu, University of Chicago \*
+  - Zach Xu, University of Chicago \*
   - Xi Chen, Stanford University \*
   - Yi Zhu, UC Berkeley \*
   - Minghao Guo, MIT \*
