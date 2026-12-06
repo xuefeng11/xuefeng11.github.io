@@ -33,7 +33,7 @@ latest_posts:
 
 **Research:** My research spans two complementary directions.
 
-- **Machine Learning Foundations**: I develop practically driven, theoretically grounded methods in reinforcement learning, Agentic AI, and generative modeling.
+- **AI Foundations**: I develop practically driven, theoretically grounded methods in reinforcement learning, Agentic AI, and generative modeling.
 
 - **AI for Biomedical Discovery**:
   My research primarily focuses on building &emsp;
@@ -44,25 +44,25 @@ In parallel, I develop novel generative AI models as core components of these sy
 - **Reinforcement Learning and Adaptive Decision-Making**
 
   - RL for post-training, test-time optimization, distillation, and self-improvement
-  - Reasoning, planning, scientific exploration, and decision-making under uncertainty
+  - Reasoning, planning, and scientific exploration under uncertainty
   - Sequential experimental design and active learning
 
 - **Agentic AI Systems**
 
-  - Agentic reinforcement learning and self-evolving agentic system
-  - Scientific hypothesis generation, autonomous discovery, and laboratory automation
+  - Agentic reinforcement learning and self-evolving agents
+  - Scientific agents for hypothesis generation, testing, and autonomous discovery
 
 - **Generative AI and World Models**
 
-  - Pretraining scientific foundation models and learning world models for prediction and planning
+  - Pretraining scientific foundation models 
+  - Building world models for prediction, simulation, and planning
 
-- **Human-AI-Robot co-scientist**
+- **Human-AI-Robot Collaboration**
 
-  - Human–AI collaboration for scientific reasoning, hypothesis refinement, and discovery
+  - Co-scientist systems that combine human scientific judgment, AI-guided experimental design, and robotic execution
 
 - **AI for Biomedicine**
-  - Biomolecular design and therapeutic discovery
-  - Virtual screening, target discovery, drug design, and lead optimization
+  - AI-accelerated drug discovery, virtual screening, and lab-in-the-loop biomolecular design
 
 <!-- - **Multimodal Machine Learning**
   - Multimodal representation learning for biological systems   -->
