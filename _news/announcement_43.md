@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-- Our paper &quot;LabOS: The AI-XR Co-Scientist That Sees and Works With Humans &quot; is accepted by **Nature**!
+- Our paper &quot;LabOS: The AI-XR Co-Scientist That Sees and Works With Humans,&quot; has been accepted for publication in **Nature**! Congratulations to all my collaborators!
